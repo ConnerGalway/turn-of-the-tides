@@ -3206,7 +3206,7 @@ function goToTourStep(n) {
       }
       setTimeout(function() { positionTour(el, step, n, targetId, isMob); }, 260);
     } else {
-      el.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      el.scrollIntoView({ behavior: 'instant', block: 'center' });
       setTimeout(function() { positionTour(el, step, n, targetId, isMob); }, 80);
     }
   }, baseDelay);
